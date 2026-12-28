@@ -1,0 +1,419 @@
+{
+  "meta": {
+    "version": "2.0.0",
+    "lastVerifiedDate": "2026-12-28",
+    "validationStatus": "Not validated against actual earnings",
+    "rangeDefinition": "Middle half of comparable channels (AIR Media-Tech P25 to P75, with median as MID). Widened when country adjustment or view-estimation fallback is enabled.",
+    "notes": "Every benchmark below is tied to a directly opened and verified URL. Unverified sources and guessed baselines are omitted. All judgment-call uncertainty parameters are labeled and editable."
+  },
+  "exchangeRate": {
+    "base": "USD",
+    "quote": "INR",
+    "rate": 93.346,
+    "asOf": "2026-12-28T06:05:54Z",
+    "sourceName": "Google Finance (USD/INR)",
+    "sourceUrl": "https://www.google.com/finance/quote/USD-INR?hl=en-IN"
+  },
+  "sources": {
+    "air2026Stats": {
+      "name": "AIR Media-Tech \u2014 State of YouTube Monetization 2026 (300 channels, 3,595 channel-months, May 2025\u2013May 2026; plus 3,000+ channel CPM by country, June 2025)",
+      "url": "https://air.io/en/air-data-findings/youtube-monetization-statistics-2026",
+      "publishedDate": "2026-10-01",
+      "retrievedDate": "2026-12-28"
+    },
+    "air2026Shorts": {
+      "name": "AIR Media-Tech \u2014 Shorts vs TikTok: Which Pays More in 2026? (274 channels Shorts RPM by country & niche)",
+      "url": "https://air.io/en/monetization/comparing-shorts-monetization-to-tiktok-creator-rewards",
+      "publishedDate": "2026-07-24",
+      "retrievedDate": "2026-12-28"
+    },
+    "dynamoi2026Country": {
+      "name": "Dynamoi \u2014 Modeled YouTube AdSense RPM by Country (Google Ads calibration, 81 markets, observations Dec 27, 2025\u2013Dec 26, 2026; India not listed)",
+      "url": "https://dynamoi.com/data/youtube-adsense-rpm",
+      "publishedDate": "2026-12-27",
+      "retrievedDate": "2026-12-28",
+      "isModeled": true
+    },
+    "gyre2026Live": {
+      "name": "Gyre (AIR Media-Tech 404-channel / 127 monetized streaming channels study) \u2014 Q4 YouTube RPM in 2026",
+      "url": "https://gyre.pro/blog/q4-youtube-rpm-and-why-a-live-stream-pays-most-in-november-and-december",
+      "publishedDate": "2026-11-10",
+      "retrievedDate": "2026-12-28"
+    },
+    "ytHelpYpp2027": {
+      "name": "YouTube Help \u2014 Changes to the YouTube Partner Program (effective Feb 1, 2027)",
+      "url": "https://support.google.com/youtube/answer/12843009?hl=en",
+      "publishedDate": "2026-08-10",
+      "retrievedDate": "2026-12-28"
+    },
+    "ytHelpShorts": {
+      "name": "YouTube Help \u2014 YouTube Shorts monetization policies",
+      "url": "https://support.google.com/youtube/answer/12504220?hl=en",
+      "publishedDate": "2026-08-10",
+      "retrievedDate": "2026-12-28"
+    },
+    "ytApiPolicy": {
+      "name": "Google for Developers \u2014 YouTube API Services Developer Policies",
+      "url": "https://developers.google.com/youtube/terms/developer-policies",
+      "publishedDate": "2026-11-06",
+      "retrievedDate": "2026-12-28"
+    },
+    "ytDerivedMetricsPolicy": {
+      "name": "Google for Developers \u2014 Additional policies for derived metrics and data storage",
+      "url": "https://developers.google.com/youtube/terms/derived-metrics-policy",
+      "publishedDate": "2026-09-14",
+      "retrievedDate": "2026-12-28"
+    }
+  },
+  "longFormNiches": {
+    "sourceId": "air2026Stats",
+    "allNicheMedianUsd": 2.3,
+    "medianMonetizedViewShare": 0.53,
+    "geographicBaselineKnown": false,
+    "videoLengthBaselineKnown": false,
+    "baselineWarning": "AIR Media-Tech does not publish the audience-country mix or average video length of its 300-channel sample. Monetized playback share (median 53%) is already embedded in these RPMs, so no monetized-share or video-length multiplier is stacked by default.",
+    "niches": {
+      "education_science": {
+        "label": "Education & Science",
+        "medianRpmUsd": 10.22,
+        "p25Usd": 2.31,
+        "p75Usd": 19.5,
+        "smallSample": false
+      },
+      "transport": {
+        "label": "Transport",
+        "medianRpmUsd": 5.69,
+        "p25Usd": 3.17,
+        "p75Usd": 9.81,
+        "smallSample": true
+      },
+      "lifestyle": {
+        "label": "Lifestyle",
+        "medianRpmUsd": 2.98,
+        "p25Usd": 1.77,
+        "p75Usd": 5.24,
+        "smallSample": false
+      },
+      "news_politics": {
+        "label": "News & Politics",
+        "medianRpmUsd": 2.6,
+        "p25Usd": 1.79,
+        "p75Usd": 3.62,
+        "smallSample": true
+      },
+      "entertainment": {
+        "label": "Entertainment",
+        "medianRpmUsd": 2.43,
+        "p25Usd": 0.88,
+        "p75Usd": 5.02,
+        "smallSample": false
+      },
+      "crafting_handmade": {
+        "label": "Crafting & Handmade",
+        "medianRpmUsd": 2.39,
+        "p25Usd": 1.0,
+        "p75Usd": 3.9,
+        "smallSample": false
+      },
+      "gadgets_tech": {
+        "label": "Gadgets & Tech",
+        "medianRpmUsd": 2.33,
+        "p25Usd": 0.7,
+        "p75Usd": 3.71,
+        "smallSample": false
+      },
+      "music": {
+        "label": "Music",
+        "medianRpmUsd": 2.28,
+        "p25Usd": 1.35,
+        "p75Usd": 4.16,
+        "smallSample": false
+      },
+      "food_cooking": {
+        "label": "Food & Cooking",
+        "medianRpmUsd": 2.25,
+        "p25Usd": 1.5,
+        "p75Usd": 3.11,
+        "smallSample": true
+      },
+      "gaming": {
+        "label": "Gaming",
+        "medianRpmUsd": 2.05,
+        "p25Usd": 0.7,
+        "p75Usd": 3.62,
+        "smallSample": false
+      },
+      "business_finance": {
+        "label": "Business & Finance",
+        "medianRpmUsd": 2.01,
+        "p25Usd": 0.73,
+        "p75Usd": 5.17,
+        "smallSample": true,
+        "note": "Fewer than 10 channels (3 channels in AIR sample); treat as directional only."
+      },
+      "health_sport": {
+        "label": "Health & Sport",
+        "medianRpmUsd": 1.23,
+        "p25Usd": 0.72,
+        "p75Usd": 1.53,
+        "smallSample": false
+      },
+      "kids_teens": {
+        "label": "Kids & Teens (Made for Kids)",
+        "medianRpmUsd": 0.33,
+        "p25Usd": 0.16,
+        "p75Usd": 0.88,
+        "smallSample": false
+      }
+    }
+  },
+  "liveNiches": {
+    "sourceId": "gyre2026Live",
+    "geographicBaselineKnown": false,
+    "niches": {
+      "education_science": {
+        "medianRpmUsd": 17.58,
+        "smallSample": false
+      },
+      "transport": {
+        "medianRpmUsd": 14.85,
+        "smallSample": true
+      },
+      "crafting_handmade": {
+        "medianRpmUsd": 9.28,
+        "smallSample": true
+      },
+      "music": {
+        "medianRpmUsd": 6.17,
+        "smallSample": false
+      },
+      "business_finance": {
+        "medianRpmUsd": 4.66,
+        "smallSample": true
+      },
+      "food_cooking": {
+        "medianRpmUsd": 4.5,
+        "smallSample": true
+      },
+      "lifestyle": {
+        "medianRpmUsd": 3.8,
+        "smallSample": false
+      },
+      "entertainment": {
+        "medianRpmUsd": 2.7,
+        "smallSample": false
+      },
+      "gaming": {
+        "medianRpmUsd": 2.49,
+        "smallSample": false
+      },
+      "gadgets_tech": {
+        "medianRpmUsd": 2.33,
+        "smallSample": true
+      },
+      "kids_teens": {
+        "medianRpmUsd": 1.45,
+        "smallSample": false
+      },
+      "news_politics": {
+        "medianRpmUsd": 2.7,
+        "smallSample": true,
+        "note": "Not listed separately in Gyre table; falls back to Entertainment median."
+      },
+      "health_sport": {
+        "medianRpmUsd": 2.7,
+        "smallSample": true,
+        "note": "Not listed separately in Gyre table; falls back to Entertainment median."
+      }
+    }
+  },
+  "countries": {
+    "longFormBaselineUsd": 1.98,
+    "longFormSourceId": "dynamoi2026Country",
+    "indiaCpmProxySourceId": "air2026Stats",
+    "shortsSourceId": "air2026Shorts",
+    "note": "Long-form country multipliers use Dynamoi modeled estimates (Google Ads calibration, retrieved Dec 28, 2026) relative to the $1.98 all-market average. India is absent from Dynamoi's 81 markets, so its long-form index uses AIR Media-Tech's June 2025 India/US advertiser CPM ratio ($0.74 / $14.67 = 0.05044x US). Because AIR's 300-channel audience mix is unknown, applying country adjustment is an explicit assumption that widens the LOW\u2013HIGH band.",
+    "markets": {
+      "US": {
+        "label": "United States",
+        "dynamoiRpmUsd": 4.42,
+        "longFormMultiplier": 2.2323,
+        "shortsRpmUsd": 0.328,
+        "isCpmProxy": false
+      },
+      "AU": {
+        "label": "Australia",
+        "dynamoiRpmUsd": 3.78,
+        "longFormMultiplier": 1.9091,
+        "shortsRpmUsd": 0.193,
+        "isCpmProxy": false
+      },
+      "CA": {
+        "label": "Canada",
+        "dynamoiRpmUsd": 3.51,
+        "longFormMultiplier": 1.7727,
+        "shortsRpmUsd": 0.165,
+        "isCpmProxy": false
+      },
+      "UK": {
+        "label": "United Kingdom",
+        "dynamoiRpmUsd": 3.19,
+        "longFormMultiplier": 1.6111,
+        "shortsRpmUsd": 0.166,
+        "isCpmProxy": false
+      },
+      "DE": {
+        "label": "Germany",
+        "dynamoiRpmUsd": 2.69,
+        "longFormMultiplier": 1.3586,
+        "shortsRpmUsd": 0.163,
+        "isCpmProxy": false
+      },
+      "CH": {
+        "label": "Switzerland",
+        "dynamoiRpmUsd": 3.82,
+        "longFormMultiplier": 1.9293,
+        "shortsRpmUsd": 0.205,
+        "isCpmProxy": false
+      },
+      "KR": {
+        "label": "South Korea",
+        "dynamoiRpmUsd": 2.32,
+        "longFormMultiplier": 1.1717,
+        "shortsRpmUsd": 0.185,
+        "isCpmProxy": false
+      },
+      "ID": {
+        "label": "Indonesia",
+        "dynamoiRpmUsd": 0.34,
+        "longFormMultiplier": 0.1717,
+        "shortsRpmUsd": 0.012,
+        "isCpmProxy": false
+      },
+      "IN": {
+        "label": "India",
+        "dynamoiRpmUsd": null,
+        "longFormMultiplier": 0.1126,
+        "shortsRpmUsd": 0.008,
+        "isCpmProxy": true,
+        "proxyFormula": "(4.42 / 1.98) * (0.74 / 14.67)"
+      },
+      "GLOBAL_AVG": {
+        "label": "Global Average (Unadjusted)",
+        "dynamoiRpmUsd": 1.98,
+        "longFormMultiplier": 1.0,
+        "shortsRpmUsd": 0.2,
+        "isCpmProxy": false,
+        "shortsSourceNote": "AIR Media-Tech's published mixed global audience Shorts benchmark ('$150-$250 per 1 million Shorts views', Jul 24, 2026): $0.15 LOW, $0.20 MID, $0.25 HIGH.",
+        "shortsSourceUrl": "https://air.io/en/monetization/comparing-shorts-monetization-to-tiktok-creator-rewards",
+        "shortsLowRpmUsd": 0.15,
+        "shortsHighRpmUsd": 0.25
+      }
+    }
+  },
+  "seasonality": {
+    "longForm": {
+      "sourceId": "air2026Stats",
+      "annualMeanUsd": 1.9833,
+      "monthlyMultipliers": {
+        "1": 0.7866,
+        "2": 0.9176,
+        "3": 0.9277,
+        "4": 0.9731,
+        "5": 0.958,
+        "6": 1.0336,
+        "7": 0.963,
+        "8": 0.9983,
+        "9": 1.084,
+        "10": 1.1042,
+        "11": 1.1849,
+        "12": 1.0689
+      }
+    },
+    "live": {
+      "sourceId": "gyre2026Live",
+      "annualMeanUsd": 4.0808,
+      "monthlyMultipliers": {
+        "1": 0.5661,
+        "2": 0.8062,
+        "3": 0.7768,
+        "4": 0.9189,
+        "5": 0.8846,
+        "6": 0.9018,
+        "7": 0.9361,
+        "8": 1.1027,
+        "9": 1.2693,
+        "10": 1.2841,
+        "11": 1.213,
+        "12": 1.3404
+      }
+    },
+    "shorts": {
+      "baselineKnown": false,
+      "defaultMultiplier": 1.0,
+      "note": "No verified 12-month Shorts seasonality curve was opened; Shorts seasonality is held neutral at 1.00x to avoid unverified stacking."
+    }
+  },
+  "rangeAdjustments": {
+    "countryWideningKnownMarket": {
+      "value": 0.15,
+      "isJudgmentCall": true,
+      "justification": "Judgment call (editable): when country adjustment is toggled ON for Dynamoi-covered markets, divides LOW by (1 + 0.15) and multiplies HIGH by (1 + 0.15) to account for AIR's unknown geographic baseline and Dynamoi's modeled rates."
+    },
+    "countryWideningCpmProxy": {
+      "value": 0.25,
+      "isJudgmentCall": true,
+      "justification": "Judgment call (editable): larger widening when country adjustment includes India (scaled via AIR advertiser CPM ratio rather than direct country RPM)."
+    },
+    "shortsSpreadPct": {
+      "value": 0.3,
+      "isJudgmentCall": true,
+      "justification": "Judgment call / assumption (editable): AIR publishes country Shorts RPM medians and a mixed global range ($0.15-$0.25/1k) but NOT per-country P25/P75; uses +/-30% around country Shorts RPM (divides LOW by 1.30, multiplies HIGH by 1.30). Labeled explicitly as an assumption, not AIR's middle half."
+    },
+    "knownRpmBandPct": {
+      "value": 0.1,
+      "isJudgmentCall": true,
+      "justification": "Judgment call (editable): when the user supplies 'I know my RPM', replaces niche + country benchmarks and applies a tight +/-10% band for normal month-to-month fluctuation."
+    },
+    "viewsSnapshotWideningPct": {
+      "value": 0.05,
+      "isJudgmentCall": true,
+      "justification": "Judgment call (editable): +/-5% widening for ~30-day snapshot timing/rounding drift."
+    },
+    "viewsFallbackWideningPct": {
+      "value": 0.4,
+      "isJudgmentCall": true,
+      "justification": "Judgment call (editable): +/-40% widening when monthly views are inferred from recent uploads without 30-day snapshots."
+    }
+  },
+  "yppRules": {
+    "policyChangeDate": "2027-02-01",
+    "termsAcceptanceDeadline": "2027-01-31",
+    "fanFundingTier": {
+      "subscribers": 500,
+      "uploads90d": 3,
+      "watchHours365d": 3000,
+      "shortsViews90d": 3000000
+    },
+    "fullMonetizationPreChange": {
+      "subscribers": 1000,
+      "watchHours365d": 4000,
+      "shortsViews90d": 10000000
+    },
+    "fullMonetizationPostChangeNewApplicant": {
+      "subscribers": 1000,
+      "watchHours365d": 8000,
+      "shortsViews90d": 20000000
+    },
+    "shortsCreatorPoolOngoingPostChange": {
+      "shortsViews90d": 10000000,
+      "note": "Effective Feb 1, 2027, ALL monetizing creators (including existing YPP members) need >=10M qualified Shorts views in the preceding 90 days to earn monthly Shorts Creator Pool & Shorts Premium revenue. Missing this does not affect long-form YPP status."
+    },
+    "activityPostChange": {
+      "watchHours365d": 1000,
+      "shortsViews90d": 1000000,
+      "longFormUploads90d": 2,
+      "shortsUploads90d": 5
+    }
+  }
+}
